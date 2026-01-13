@@ -1,0 +1,14 @@
+{
+  "id": "shakeoracle",
+  "name": "Shake Oracle",
+  "shortName": "Oracle",
+  "version": "1.0.0",
+  "description": "Decision maker with HR confidence. Shake for answers!",
+  "icon": "app.png",
+  "type": "app",
+  "tags": "tool,game",
+  "supports": ["BANGLEJS2"],
+  "storage": [
+    {"name": "shakeoracle.app.js", "url": "app.js"}
+  ]
+}
