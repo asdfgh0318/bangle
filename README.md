@@ -21,9 +21,9 @@ A collection of projects for Bangle.js 2 smartwatch - from autonomous vehicles t
 
 | App | Description | Status |
 |-----|-------------|--------|
-| shake-oracle | Decision maker with HR confidence | Planned |
-| focus-flow | Pomodoro + HR gamification | Planned |
-| zen-maze | Tilt maze where calmness helps | Planned |
+| shake-oracle | Decision maker with HR confidence | Done |
+| focus-flow | Pomodoro + HR gamification | Done |
+| zen-maze | Tilt maze where calmness helps | Done |
 
 ## Structure
 

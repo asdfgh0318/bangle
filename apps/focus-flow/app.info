@@ -1,0 +1,15 @@
+{
+  "id": "focusflow",
+  "name": "Focus Flow",
+  "shortName": "Focus",
+  "version": "1.0.0",
+  "description": "Pomodoro timer with HR gamification. Stay calm, earn points!",
+  "icon": "app.png",
+  "type": "app",
+  "tags": "tool,health",
+  "supports": ["BANGLEJS2"],
+  "storage": [
+    {"name": "focusflow.app.js", "url": "app.js"},
+    {"name": "focusflow.json", "url": ""}
+  ]
+}

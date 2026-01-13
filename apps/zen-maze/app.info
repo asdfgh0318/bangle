@@ -1,0 +1,15 @@
+{
+  "id": "zenmaze",
+  "name": "Zen Maze",
+  "shortName": "Zen",
+  "version": "1.0.0",
+  "description": "Tilt labyrinth where calmness helps. Lower HR = better control!",
+  "icon": "app.png",
+  "type": "app",
+  "tags": "game,health",
+  "supports": ["BANGLEJS2"],
+  "storage": [
+    {"name": "zenmaze.app.js", "url": "app.js"},
+    {"name": "zenmaze.json", "url": ""}
+  ]
+}
