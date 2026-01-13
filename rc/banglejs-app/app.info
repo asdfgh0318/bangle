@@ -1,0 +1,14 @@
+{
+  "id": "banglerc",
+  "name": "Bangle RC",
+  "shortName": "RC",
+  "version": "1.0.0",
+  "description": "Control robots with tilt, touch, and heart rate",
+  "icon": "app.png",
+  "type": "app",
+  "tags": "tool,bluetooth,game",
+  "supports": ["BANGLEJS2"],
+  "storage": [
+    {"name": "banglerc.app.js", "url": "app.js"}
+  ]
+}
