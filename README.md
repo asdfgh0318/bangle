@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="bangle banner" width="100%">
+</p>
+
 # Bangle.js Projects
 
 A collection of projects for Bangle.js 2 smartwatch - from autonomous vehicles to fun standalone apps.
